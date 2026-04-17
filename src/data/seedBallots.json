@@ -1,0 +1,428 @@
+[
+  {
+    "priorities": [
+      "stipend",
+      "quiet-hours",
+      "dogs",
+      "chairs",
+      "monitor",
+      "commute",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "socials"
+    ]
+  },
+  {
+    "priorities": [
+      "commute",
+      "chairs",
+      "monitor",
+      "stipend",
+      "coffee",
+      "dogs",
+      "quiet-hours",
+      "focus-room"
+    ],
+    "deprioritized": [
+      "core-hours"
+    ]
+  },
+  {
+    "priorities": [
+      "quiet-hours",
+      "chairs",
+      "stipend",
+      "commute",
+      "socials",
+      "monitor",
+      "focus-room",
+      "core-hours"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "monitor",
+      "stipend",
+      "dogs",
+      "quiet-hours",
+      "chairs",
+      "focus-room",
+      "coffee",
+      "commute"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "chairs",
+      "focus-room",
+      "monitor",
+      "quiet-hours",
+      "core-hours",
+      "coffee",
+      "stipend"
+    ],
+    "deprioritized": [
+      "commute",
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "chairs",
+      "commute",
+      "quiet-hours",
+      "coffee",
+      "stipend",
+      "core-hours",
+      "focus-room",
+      "monitor"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "commute",
+      "focus-room",
+      "monitor",
+      "coffee",
+      "chairs",
+      "stipend",
+      "quiet-hours"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "stipend",
+      "core-hours",
+      "quiet-hours",
+      "chairs",
+      "coffee",
+      "focus-room",
+      "monitor"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "chairs",
+      "socials",
+      "commute",
+      "quiet-hours",
+      "monitor",
+      "focus-room",
+      "stipend",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "dogs",
+      "chairs",
+      "monitor",
+      "quiet-hours",
+      "focus-room",
+      "socials",
+      "stipend",
+      "core-hours",
+      "commute",
+      "coffee"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "coffee",
+      "dogs",
+      "chairs",
+      "quiet-hours",
+      "stipend",
+      "focus-room",
+      "core-hours",
+      "commute",
+      "monitor"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "monitor",
+      "stipend",
+      "chairs",
+      "core-hours",
+      "quiet-hours",
+      "commute",
+      "focus-room"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "stipend",
+      "chairs",
+      "monitor",
+      "quiet-hours",
+      "focus-room",
+      "coffee",
+      "commute",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "dogs",
+      "socials"
+    ]
+  },
+  {
+    "priorities": [
+      "commute",
+      "stipend",
+      "quiet-hours",
+      "coffee",
+      "chairs",
+      "focus-room",
+      "monitor"
+    ],
+    "deprioritized": [
+      "core-hours",
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "stipend",
+      "quiet-hours",
+      "coffee",
+      "focus-room",
+      "commute",
+      "core-hours",
+      "chairs",
+      "monitor"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "socials",
+      "quiet-hours",
+      "commute",
+      "monitor",
+      "coffee",
+      "chairs",
+      "stipend",
+      "focus-room"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "commute",
+      "dogs",
+      "monitor",
+      "coffee",
+      "chairs",
+      "stipend",
+      "quiet-hours",
+      "focus-room"
+    ],
+    "deprioritized": [
+      "core-hours"
+    ]
+  },
+  {
+    "priorities": [
+      "focus-room",
+      "chairs",
+      "commute",
+      "stipend",
+      "monitor",
+      "quiet-hours",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "chairs",
+      "monitor",
+      "dogs",
+      "coffee",
+      "quiet-hours",
+      "focus-room",
+      "stipend",
+      "core-hours"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "socials",
+      "chairs",
+      "focus-room",
+      "monitor",
+      "stipend",
+      "quiet-hours",
+      "commute",
+      "coffee"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "quiet-hours",
+      "focus-room",
+      "chairs",
+      "stipend",
+      "core-hours",
+      "coffee",
+      "commute"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "dogs",
+      "quiet-hours",
+      "chairs",
+      "focus-room",
+      "commute",
+      "stipend",
+      "monitor"
+    ],
+    "deprioritized": [
+      "coffee"
+    ]
+  },
+  {
+    "priorities": [
+      "core-hours",
+      "quiet-hours",
+      "monitor",
+      "stipend",
+      "chairs",
+      "commute"
+    ],
+    "deprioritized": [
+      "dogs",
+      "socials"
+    ]
+  },
+  {
+    "priorities": [
+      "stipend",
+      "quiet-hours",
+      "monitor",
+      "focus-room",
+      "chairs",
+      "core-hours",
+      "coffee",
+      "commute"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "stipend",
+      "chairs",
+      "quiet-hours",
+      "focus-room",
+      "core-hours",
+      "coffee",
+      "monitor"
+    ],
+    "deprioritized": [
+      "commute",
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "chairs",
+      "socials",
+      "monitor",
+      "stipend",
+      "quiet-hours",
+      "coffee",
+      "focus-room",
+      "commute"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "coffee",
+      "commute",
+      "monitor",
+      "quiet-hours",
+      "focus-room",
+      "chairs",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "quiet-hours",
+      "commute",
+      "monitor",
+      "stipend",
+      "focus-room",
+      "chairs",
+      "core-hours"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  },
+  {
+    "priorities": [
+      "socials",
+      "stipend",
+      "chairs",
+      "quiet-hours",
+      "focus-room",
+      "monitor",
+      "commute"
+    ],
+    "deprioritized": []
+  },
+  {
+    "priorities": [
+      "core-hours",
+      "chairs",
+      "quiet-hours",
+      "stipend",
+      "commute"
+    ],
+    "deprioritized": [
+      "dogs"
+    ]
+  }
+]
